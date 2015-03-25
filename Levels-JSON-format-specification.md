@@ -13,7 +13,7 @@ Each level data must return object with following properties:
 ```
 
 ## Map
-The level.map array can contain only objects with this properties:
+The `level.map` array can contain only objects with this properties:
 
 ```json
 {
@@ -54,7 +54,7 @@ This adds text to map, optionally setting font size.
 ```
 
 ## Characters
-Characters object looks like this:
+The `level.characters` object looks like this:
 
 ```json
 {
