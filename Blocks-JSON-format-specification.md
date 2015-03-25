@@ -5,6 +5,8 @@ Each block is defined by `object`:
 {
 	"name": "BlockName",
 	"key": "blockKey",
+	"width": 50,
+	"height": 50,
 	"passable": true,
 	"css": "block-class",
 	"data": {}
