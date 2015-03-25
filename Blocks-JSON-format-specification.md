@@ -44,3 +44,6 @@ Accepts `string` with **one** CSS class or `array` with more classes:
 	]
 }
 ```
+
+## Data
+Data can contain specific values for block logic. There is no specification for data yet, but at least empty object is required.
